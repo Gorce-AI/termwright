@@ -2449,6 +2449,21 @@
             ]
           },
           {
+            "frameworkVersion": "v1.3.10",
+            "id": "charm-v1.3.10-9a5ca71cef3b",
+            "modules": [
+              {
+                "name": "github.com/charmbracelet/bubbles",
+                "optional": true,
+                "version": "v1.0.1"
+              },
+              {
+                "name": "github.com/charmbracelet/bubbletea",
+                "version": "v1.3.10"
+              }
+            ]
+          },
+          {
             "frameworkVersion": "v2.0.8",
             "id": "charm-v2.0.8-ea91ff340ca1",
             "modules": [
